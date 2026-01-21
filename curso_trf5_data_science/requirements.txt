@@ -1,0 +1,43 @@
+# Core
+pandas
+numpy
+pyarrow
+sqlalchemy
+psycopg2-binary
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+category_encoders
+prophet
+shap
+lime
+optuna
+
+# NLP & LLM
+spacy
+transformers
+torch
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+
+# Deploy & API
+fastapi
+uvicorn
+pydantic
+streamlit
+joblib
+
+# Utilities
+python-dotenv
+tqdm
+jupyterlab
