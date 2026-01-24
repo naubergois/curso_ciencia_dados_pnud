@@ -1549,6 +1549,324 @@ print('P baixo -> Surpresa! -> Rejeita H0.')""",
     
     "notebook_slide_94_ordem_rank.ipynb": """print('Usado em testes não paramétricos.')
 print('Substitui valores brutos por sua posição relativa.')""",
+
+    # --- PART 10: PYOD EXERCISES (226-238) ---
+    "notebook_slide_226_pyod_introducao.ipynb": """import pandas as pd
+import matplotlib.pyplot as plt
+from pyod.models.knn import KNN
+from pyod.utils.data import generate_data
+
+# 1. Gerar Dados
+X_train, X_test, y_train, y_test = generate_data(n_train=100, n_test=50, n_features=2, contamination=0.1, random_state=42)
+
+# 2. Treinar
+clf = KNN()
+clf.fit(X_train)
+
+# 3. Prever
+y_pred = clf.predict(X_test)
+scores = clf.decision_function(X_test)
+
+# 4. Visualizar
+plt.scatter(X_test[:,0], X_test[:,1], c=y_pred, cmap='coolwarm')
+plt.title("PyOD KNN: Azul=Inlier, Vermelho=Outlier")
+plt.show()
+
+print("Scores dos 5 primeiros:", scores[:5])""",
+
+    "notebook_slide_227_pyod_instalacao_hello_world.ipynb": """# pip install pyod
+print("Instalação com: !pip install pyod")
+print("Hello World: Importar KNN, Treinar e Prever.")""",
+
+    "notebook_slide_228_pyod_geracao_dados_teste.ipynb": """from pyod.utils.data import generate_data
+import matplotlib.pyplot as plt
+
+X, _, y, _ = generate_data(n_train=200, n_features=2, contamination=0.2, random_state=42)
+plt.scatter(X[:,0], X[:,1], c=y, cmap='viridis')
+plt.title("Dados Gerados (Amarelo=Outlier)")
+plt.show()""",
+
+    "notebook_slide_229_pyod_metodos_lineares_estatisticos.ipynb": """import numpy as np
+from scipy.stats import zscore
+import matplotlib.pyplot as plt
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
+
+# Parte 1: Z-Score
+data = np.random.normal(0, 1, 100)
+data[99] = 10 # Outlier
+z = zscore(data)
+print("Outliers (Z > 3):", np.where(np.abs(z) > 3))
+
+# Parte 2: PCA
+data_2d = np.random.normal(0, 1, (100, 2))
+scale = StandardScaler()
+pca = PCA(n_components=1)
+proj = pca.fit_transform(scale.fit_transform(data_2d))
+recon = pca.inverse_transform(proj)
+mse = np.mean((data_2d - recon)**2, axis=1)
+plt.hist(mse, bins=20)
+plt.title("Histograma de Erro de Reconstrução PCA")
+plt.show()""",
+
+    "notebook_slide_230_pyod_metodos_proximidade_knn.ipynb": """from pyod.models.knn import KNN
+from pyod.utils.data import generate_data
+import matplotlib.pyplot as plt
+
+X_train, X_test, _, _ = generate_data(n_train=100, n_features=2, contamination=0.1)
+
+# Testando vizinhos
+for k in [1, 5, 20]:
+    clf = KNN(n_neighbors=k)
+    clf.fit(X_train)
+    y_pred = clf.predict(X_test)
+    plt.scatter(X_test[:,0], X_test[:,1], c=y_pred)
+    plt.title(f"KNN com k={k}")
+    plt.show()""",
+
+    "notebook_slide_231_pyod_metodos_densidade_lof.ipynb": """from pyod.models.lof import LOF
+from pyod.utils.data import generate_data
+import matplotlib.pyplot as plt
+
+X, _, _, _ = generate_data(n_train=200, n_features=2, contamination=0.1)
+
+clf = LOF(n_neighbors=20)
+clf.fit(X)
+y_pred = clf.predict(X)
+
+plt.scatter(X[:,0], X[:,1], c=y_pred, cmap='autumn')
+plt.title("LOF (Local Outlier Factor)")
+plt.show()""",
+
+    "notebook_slide_232_pyod_isolation_forest.ipynb": """from pyod.models.iforest import IForest
+from pyod.utils.data import generate_data
+import matplotlib.pyplot as plt
+
+X, _, _, _ = generate_data(n_train=200, n_features=2, contamination=0.1)
+
+clf = IForest(n_estimators=100, random_state=42)
+clf.fit(X)
+y_pred = clf.predict(X)
+
+plt.scatter(X[:,0], X[:,1], c=y_pred, cmap='cool')
+plt.title("Isolation Forest")
+plt.show()""",
+
+    "notebook_slide_233_pyod_autoencoders.ipynb": """# Requer tensorflow/keras instalado
+from pyod.models.auto_encoder import AutoEncoder
+from pyod.utils.data import generate_data
+import matplotlib.pyplot as plt
+
+print("Simulando AutoEncoder (pode demorar se rodar de verdade)...")
+# clf = AutoEncoder(hidden_neurons=[2, 1, 2], epochs=10)
+# clf.fit(X_train)
+print("Autoencoder aprende a comprimir e reconstruir. Erro alto = Outlier.")""",
+
+    "notebook_slide_234_pyod_combinacao_modelos.ipynb": """from pyod.models.knn import KNN
+from pyod.models.lof import LOF
+from pyod.models.iforest import IForest
+from pyod.models.combination import average, maximization
+from pyod.utils.data import generate_data
+import numpy as np
+
+X, _, _, _ = generate_data(n_train=100)
+
+m1 = KNN().fit(X)
+m2 = LOF().fit(X)
+m3 = IForest().fit(X)
+
+s1 = m1.decision_scores_
+s2 = m2.decision_scores_
+s3 = m3.decision_scores_
+
+# Combinando Scores (Média)
+final_scores = average(np.column_stack([s1, s2, s3]))
+print("Scores combinados (Average):", final_scores[:5])""",
+
+    "notebook_slide_235_pyod_scores_decisao_vs_labels.ipynb": """from pyod.models.knn import KNN
+from pyod.utils.data import generate_data
+import matplotlib.pyplot as plt
+
+X, _, _, _ = generate_data(n_train=200, contamination=0.1)
+clf = KNN().fit(X)
+scores = clf.decision_scores_
+labels = clf.labels_
+
+plt.hist(scores, bins=20)
+plt.title("Histograma de Scores de Anomalia")
+plt.xlabel("Score (Maior = Mais Anômalo)")
+plt.show()""",
+
+    "notebook_slide_236_pyod_metricas_avaliacao.ipynb": """from sklearn.metrics import roc_auc_score, precision_score
+from pyod.utils.data import generate_data
+from pyod.models.knn import KNN
+
+X_train, X_test, y_train, y_test = generate_data(n_train=100, n_test=50)
+clf = KNN().fit(X_train)
+probs = clf.predict_proba(X_test)[:, 1]
+
+print(f"ROC AUC: {roc_auc_score(y_test, probs):.4f}")""",
+
+    "notebook_slide_237_pyod_explicabilidade.ipynb": """import pandas as pd
+from pyod.models.knn import KNN
+from pyod.utils.data import generate_data
+
+X, _, _, _ = generate_data(n_train=100, n_features=5)
+clf = KNN().fit(X)
+scores = clf.decision_scores_
+
+# Analisando os Top 3 Outliers
+df = pd.DataFrame(X, columns=['F1','F2','F3','F4','F5'])
+df['score'] = scores
+print(df.nlargest(3, 'score'))
+print("Feature Analysis: Compare valores dos outliers com a média global.")""",
+
+    "notebook_slide_238_pyod_laboratorio_fraude.ipynb": """print("Laboratório de Fraude em Cartão de Crédito")
+print("1. Carregar dataset creditcard.csv (Kaggle)")
+print("2. Treinar IsolationForest e KNN")
+print("3. Avaliar com ROC-AUC (devido ao desbalanceamento extremo)")
+print("4. Plotar matriz de confusão.")""",
+
+    # --- PART 11: NLP & ML FOUNDATIONS (251-271) ---
+    "notebook_slide_251_feature_engineering_text.ipynb": """import pandas as pd
+from sklearn.preprocessing import LabelEncoder
+
+df = pd.DataFrame({'Assunto': ['Dívida', 'FGTS', 'Outros'], 'Prioridade': ['Alta', 'Média', 'Baixa']})
+
+# One-Hot
+print("One Hot:")
+print(pd.get_dummies(df['Assunto'], prefix='Assunto'))
+
+# Label Encoder
+le = LabelEncoder()
+df['Prior_Enc'] = le.fit_transform(df['Prioridade'])
+print("\\nLabel Encoded:")
+print(df)""",
+
+    "notebook_slide_252_dictvectorizer.ipynb": """from sklearn.feature_extraction import DictVectorizer
+
+data = [{'nome': 'Ana', 'idade': 20}, {'nome': 'Beto', 'idade': 25}]
+vec = DictVectorizer(sparse=False)
+res = vec.fit_transform(data)
+
+print("Features:", vec.get_feature_names_out())
+print("Matriz:", res)""",
+
+    "notebook_slide_253_dataset_iris.ipynb": """from sklearn.datasets import load_iris
+import pandas as pd
+
+data = load_iris()
+df = pd.DataFrame(data.data, columns=data.feature_names)
+df['target'] = data.target
+
+print(df.head())
+print(df['target'].value_counts())""",
+
+    "notebook_slide_254_objeto_bunch.ipynb": """from sklearn.datasets import load_iris
+bunch = load_iris()
+print("Keys:", bunch.keys())
+print("Feature Names:", bunch.feature_names)
+print("Target Names:", bunch.target_names)""",
+
+    "notebook_slide_255_real_world_datasets.ipynb": """from sklearn.datasets import fetch_california_housing
+data = fetch_california_housing()
+print("Dataset California Housing Carregado!")
+print(data.DESCR[:500])""",
+
+    "notebook_slide_256_dados_sinteticos.ipynb": """from sklearn.datasets import make_blobs, make_regression
+import matplotlib.pyplot as plt
+
+X, y = make_blobs(n_samples=100, centers=3)
+plt.scatter(X[:,0], X[:,1], c=y)
+plt.title("Blobs Sintéticos")
+plt.show()""",
+
+    "notebook_slide_257_classico_iris.ipynb": """from sklearn.datasets import load_iris
+iris = load_iris()
+print("Targets:", iris.target_names)
+print("Primeira amostra:", iris.data[0])""",
+
+    "notebook_slide_258_dataset_mnist.ipynb": """from sklearn.datasets import load_digits
+import matplotlib.pyplot as plt
+
+# Usando load_digits (versão leve do MNIST)
+digits = load_digits()
+plt.imshow(digits.images[0], cmap='gray')
+plt.title(f"Label: {digits.target[0]}")
+plt.show()""",
+
+    "notebook_slide_259_fundamentos_ml.ipynb": """print("Conceito: Programação Tradicional (Regras) vs ML (Dados -> Padrão).")
+print("Em ML, a máquina deduz as regras a partir dos exemplos (X -> y).")""",
+
+    "notebook_slide_260_tipos_de_alvo.ipynb": """from sklearn.datasets import make_regression, make_classification
+
+# Regressão (Alvo Contínuo)
+Xr, yr = make_regression(n_samples=10)
+print("Regressão (Target):", yr[:5])
+
+# Classificação (Alvo Discreto)
+Xc, yc = make_classification(n_samples=10)
+print("Classificação (Target):", yc[:5])""",
+
+    "notebook_slide_261_problema_fundamental.ipynb": """print("Computadores só entendem Números.")
+print("Texto precisa virar Vetor (Vetorização).")""",
+
+    "notebook_slide_262_transformando_texto_numeros.ipynb": """from sklearn.feature_extraction.text import CountVectorizer
+
+corpus = ["O gato roeu", "O rato correu"]
+vec = CountVectorizer()
+X = vec.fit_transform(corpus)
+print("Vocab:", vec.get_feature_names_out())
+print("Matriz Count:\\n", X.toarray())""",
+
+    "notebook_slide_263_garbage_in_out.ipynb": """print("Garbage In, Garbage Out.")
+print("Se o texto estiver sujo (HTML, erros), o modelo aprende errado.")""",
+
+    "notebook_slide_264_bag_of_words.ipynb": """from sklearn.feature_extraction.text import CountVectorizer
+corpus = ["Eu amo Python", "Eu odeio Java", "Python é legal"]
+vec = CountVectorizer()
+print(vec.fit_transform(corpus).toarray())
+print(vec.get_feature_names_out())""",
+
+    "notebook_slide_265_visao_geral_tecnicas.ipynb": """print("1. Bag of Words (Contagem)")
+print("2. TF-IDF (Frequência Ponderada)")
+print("3. Embeddings (Semântica Densa - Word2Vec, BERT)")""",
+
+    "notebook_slide_266_pre_processamento.ipynb": """import nltk
+# nltk.download('stopwords')
+# nltk.download('punkt')
+from nltk.corpus import stopwords
+from nltk.tokenize import word_tokenize
+
+text = "O advogado não compareceu."
+tokens = word_tokenize(text.lower())
+stops = set(stopwords.words('portuguese'))
+clean = [w for w in tokens if w not in stops and w.isalnum()]
+print(clean)""",
+
+    "notebook_slide_267_bag_of_words_contar.ipynb": """# Repetição prática do 264
+print("BoW = Histograma de palavras.")""",
+
+    "notebook_slide_268_label_encoding.ipynb": """from sklearn.preprocessing import LabelEncoder
+le = LabelEncoder()
+labels = ["Baixo", "Médio", "Alto", "Baixo"]
+print(le.fit_transform(labels))""",
+
+    "notebook_slide_269_one_hot_encoding.ipynb": """from sklearn.preprocessing import OneHotEncoder
+import numpy as np
+ohe = OneHotEncoder(sparse=False)
+data = np.array([['Azul'], ['Vermelho'], ['Verde']])
+print(ohe.fit_transform(data))""",
+
+    "notebook_slide_270_entendendo_one_hot_encoding.ipynb": """import pandas as pd
+df = pd.DataFrame({'Obj': ['Cachorro', 'Maçã', 'Azul']})
+print(pd.get_dummies(df))""",
+
+    "notebook_slide_271_TFIDF.ipynb": """from sklearn.feature_extraction.text import TfidfVectorizer
+corpus = ["O gato comeu o rato", "O rato comeu o queijo"]
+vec = TfidfVectorizer()
+print(vec.fit_transform(corpus).toarray())
+print("IDF:", vec.idf_)""",
 }
 
 # New function to inject common libraries implicitly if needed, 
