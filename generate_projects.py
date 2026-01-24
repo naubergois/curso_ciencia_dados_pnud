@@ -209,7 +209,8 @@ projects_struct = {
     "part_7": ["project_1_onehot_vs_label.ipynb", "project_2_binning_age.ipynb", "project_3_rfe_selection.ipynb", "project_4_polinomiais.ipynb", "project_5_mutual_info.ipynb"],
     "part_8": ["project_1_knn_imputer.ipynb", "project_2_rolling_window.ipynb", "project_3_prophet_simple.ipynb", "project_4_resample_time.ipynb", "project_5_lag_features.ipynb"],
     "part_9": ["project_1_iqr_cleaner.ipynb", "project_2_boxplot_analysis.ipynb", "project_3_dbscan_outlier.ipynb", "project_4_winsorization.ipynb", "project_5_impacto_regressao.ipynb"],
-    "part_10": ["project_1_iforest_fraud.ipynb", "project_2_knn_outlier.ipynb", "project_3_lof_analysis.ipynb", "project_4_autoencoder.ipynb", "project_5_ensemble_pyod.ipynb"]
+    "part_10": ["project_1_iforest_fraud.ipynb", "project_2_knn_outlier.ipynb", "project_3_lof_analysis.ipynb", "project_4_autoencoder.ipynb", "project_5_ensemble_pyod.ipynb"],
+    "part_11": ["project_1_spam_detection_tfidf.ipynb", "project_2_news_classification_bow.ipynb", "project_3_sentiment_analysis_pipeline.ipynb", "project_4_keyword_extraction.ipynb", "project_5_text_clustering_kmeans.ipynb"]
 }
 
 for part, files in projects_struct.items():

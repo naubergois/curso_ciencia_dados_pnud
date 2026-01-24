@@ -27,6 +27,17 @@ def fill_notebooks(root_dir):
                         # Overwrite the source with the new improved solution
                         last_code_cell['source'] = solution_code.splitlines(keepends=True)
                         updated = True
+                    else:
+                        # Create a new cell if none exists
+                        new_cell = {
+                            "cell_type": "code",
+                            "execution_count": None,
+                            "metadata": {},
+                            "outputs": [],
+                            "source": solution_code.splitlines(keepends=True)
+                        }
+                        nb['cells'].append(new_cell)
+                        updated = True
                     
                     # If no placeholder found, maybe append a cell? Or assume it's already structured.
                     # The generator put "# Escreva sua solução aqui" in the cell.
