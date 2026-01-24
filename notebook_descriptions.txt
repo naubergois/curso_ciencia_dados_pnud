@@ -1,0 +1,1221 @@
+FILE: notebook_slide_226_pyod_introducao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_10/notebook_slide_226_pyod_introducao.ipynb
+DESC: # Notebook Slide 226 Pyod Introducao
+
+**Slide/Página**: 226
+
+**Conceito**: Introdução ao PyOD (Unified API, Algoritmos, Compatibilidade)
+
+**Frameworks Sugeridos**: Scikit-learn, PyOD, Matplotlib, Pandas
+
+----------------------------------------
+FILE: notebook_slide_103_anova.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_103_anova.ipynb
+DESC: # Notebook Slide 103 Anova
+
+**Slide/Página**: 103
+
+**Conceito**: Introdução à ANOVA para comparação de múltiplos grupos.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_110_qui_quadrado_cenarios.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_110_qui_quadrado_cenarios.ipynb
+DESC: # Notebook Slide 110 Qui Quadrado Cenarios
+
+**Slide/Página**: 110
+
+**Conceito**: Aplicação do teste Qui-Quadrado em diferentes cenários.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_115_causalidade.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_115_causalidade.ipynb
+DESC: # Notebook Slide 115 Causalidade
+
+**Slide/Página**: 115
+
+**Conceito**: O Perigo da Causalidade: Correlação NÃO é Causa!
+
+**Frameworks Sugeridos**: Nenhum framework é estritamente necessário.
+
+----------------------------------------
+FILE: notebook_slide_105_solucao_anova.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_105_solucao_anova.ipynb
+DESC: # Notebook Slide 105 Solucao Anova
+
+**Slide/Página**: 105
+
+**Conceito**: A ANOVA como solução elegante para comparar vários grupos.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_104_multiplas_comparacoes.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_104_multiplas_comparacoes.ipynb
+DESC: # Notebook Slide 104 Multiplas Comparacoes
+
+**Slide/Página**: 104
+
+**Conceito**: O problema das múltiplas comparações e por que não rodar vários testes T.
+
+**Frameworks Sugeridos**: Nenhum framework é estritamente necessário, mas `numpy` para simular os dados pode ser útil.
+
+----------------------------------------
+FILE: notebook_slide_114_relacoes_variaveis.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_114_relacoes_variaveis.ipynb
+DESC: # Notebook Slide 114 Relacoes Variaveis
+
+**Slide/Página**: 114
+
+**Conceito**: Correlações Entre Variáveis Numéricas.
+
+**Frameworks Sugeridos**: `pandas`, `numpy`, `matplotlib.pyplot` ou `seaborn`.
+
+----------------------------------------
+FILE: notebook_slide_123_formulacao_problema.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_123_formulacao_problema.ipynb
+DESC: # Notebook Slide 123 Formulacao Problema
+
+**Slide/Página**: 123
+
+**Conceito**: Formulação de Problemas de Machine Learning.
+
+**Frameworks Sugeridos**: N/A (Exercício de Formulação)
+
+----------------------------------------
+FILE: notebook_slide_101_teste_t.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_101_teste_t.ipynb
+DESC: # Notebook Slide 101 Teste T
+
+**Slide/Página**: 101
+
+**Conceito**: Teste T de Student para comparação de dois grupos independentes.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_118_queijo_lencois.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_118_queijo_lencois.ipynb
+DESC: # Notebook Slide 118 Queijo Lencois
+
+**Slide/Página**: 118
+
+**Conceito**: Correlação não implica causalidade (Exemplos).
+
+**Frameworks Sugeridos**: `pandas`, `matplotlib.pyplot`
+
+----------------------------------------
+FILE: notebook_slide_111_veredito_qui_quadrado.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_111_veredito_qui_quadrado.ipynb
+DESC: # Notebook Slide 111 Veredito Qui Quadrado
+
+**Slide/Página**: 111
+
+**Conceito**: Interpretando o Resultado do Teste Qui-Quadrado
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_121_tipos_modelos.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_121_tipos_modelos.ipynb
+DESC: # Notebook Slide 121 Tipos Modelos
+
+**Slide/Página**: 121
+
+**Conceito**: Tipos de Modelos (Regressão, Classificação, Agrupamento)
+
+**Frameworks Sugeridos**: N/A - Slide introdutório, sem exercício prático diretamente relacionado.
+
+----------------------------------------
+FILE: notebook_slide_102_codigo_teste_t.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_102_codigo_teste_t.ipynb
+DESC: # Notebook Slide 102 Codigo Teste T
+
+**Slide/Página**: 102
+
+**Conceito**: Implementação do Teste T Independente em Python.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_112_regra_ouro_qui_quadrado.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_112_regra_ouro_qui_quadrado.ipynb
+DESC: # Notebook Slide 112 Regra Ouro Qui Quadrado
+
+**Slide/Página**: 112
+
+**Conceito**: A Regra de Ouro do Qui-Quadrado: Frequências Esperadas.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_116_margarina_divorcio.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_116_margarina_divorcio.ipynb
+DESC: # Notebook Slide 116 Margarina Divorcio
+
+**Slide/Página**: 116
+
+**Conceito**: Correlação não implica causalidade (Exemplos).
+
+**Frameworks Sugeridos**: `pandas`, `matplotlib.pyplot`
+
+----------------------------------------
+FILE: notebook_slide_108_dados_categoricos.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_108_dados_categoricos.ipynb
+DESC: # Notebook Slide 108 Dados Categoricos
+
+**Slide/Página**: 108
+
+**Conceito**: Introdução a Dados Categóricos.
+
+**Frameworks Sugeridos**: `pandas`, `numpy`, `matplotlib.pyplot` ou `seaborn`
+
+----------------------------------------
+FILE: notebook_slide_119_gastos_ciencia_suicidios.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_119_gastos_ciencia_suicidios.ipynb
+DESC: # Notebook Slide 119 Gastos Ciencia Suicidios
+
+**Slide/Página**: 119
+
+**Conceito**: Correlação não implica causalidade (Exemplos).
+
+**Frameworks Sugeridos**: `pandas`, `matplotlib.pyplot`
+
+----------------------------------------
+FILE: notebook_slide_117_cage_afogamentos.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_117_cage_afogamentos.ipynb
+DESC: # Notebook Slide 117 Cage Afogamentos
+
+**Slide/Página**: 117
+
+**Conceito**: Correlação não implica causalidade (Exemplos).
+
+**Frameworks Sugeridos**: `pandas`, `matplotlib.pyplot`
+
+----------------------------------------
+FILE: notebook_slide_125_grafico_classificacao_regressao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_125_grafico_classificacao_regressao.ipynb
+DESC: # Notebook Slide 125 Grafico Classificacao Regressao
+
+**Slide/Página**: 125
+
+**Conceito**: Representação gráfica de problemas de Classificação e Regressão.
+
+**Frameworks Sugeridos**: `matplotlib`, `sklearn`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_109_teste_qui_quadrado.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_109_teste_qui_quadrado.ipynb
+DESC: # Notebook Slide 109 Teste Qui Quadrado
+
+**Slide/Página**: 109
+
+**Conceito**: Teste de Independência Qui-Quadrado.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_107_teste_pos_hoc.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_107_teste_pos_hoc.ipynb
+DESC: # Notebook Slide 107 Teste Pos Hoc
+
+**Slide/Página**: 107
+
+**Conceito**: Testes Pós-Hoc para identificar quais grupos são diferentes após a ANOVA.
+
+**Frameworks Sugeridos**: `statsmodels.stats.multicomp`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_122_supervisionado_nao_supervisionado.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_122_supervisionado_nao_supervisionado.ipynb
+DESC: # Notebook Slide 122 Supervisionado Nao Supervisionado
+
+**Slide/Página**: 122
+
+**Conceito**: Aprendizado Supervisionado vs. Não Supervisionado.
+
+**Frameworks Sugeridos**: `sklearn`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_106_anova_visualizacao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_106_anova_visualizacao.ipynb
+DESC: # Notebook Slide 106 Anova Visualizacao
+
+**Slide/Página**: 106
+
+**Conceito**: Ilustração da lógica da ANOVA.
+
+**Frameworks Sugeridos**: `scipy.stats`, `pandas`, `numpy`, `matplotlib.pyplot` ou `seaborn`.
+
+----------------------------------------
+FILE: notebook_slide_124_escolha_do_modelo.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_124_escolha_do_modelo.ipynb
+DESC: # Notebook Slide 124 Escolha Do Modelo
+
+**Slide/Página**: 124
+
+**Conceito**: Escolha do Modelo Adequado.
+
+**Frameworks Sugeridos**: `sklearn`, `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_120_conclusao_correlacao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_120_conclusao_correlacao.ipynb
+DESC: # Notebook Slide 120 Conclusao Correlacao
+
+**Slide/Página**: 120
+
+**Conceito**: Conclusão: Correlação não é Causalidade.
+
+**Frameworks Sugeridos**: Nenhum framework é estritamente necessário.
+
+----------------------------------------
+FILE: notebook_slide_113_detetive_tabela.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_5/notebook_slide_113_detetive_tabela.ipynb
+DESC: # Notebook Slide 113 Detetive Tabela
+
+**Slide/Página**: 113
+
+**Conceito**: Detetive e Tabela de Contingência.
+
+**Frameworks Sugeridos**: `pandas`, `numpy`
+
+----------------------------------------
+FILE: notebook_slide_27_padronizacao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_2/notebook_slide_27_padronizacao.ipynb
+DESC: # Notebook Slide 27 Padronizacao
+
+**Slide/Página**: 27
+
+**Conceito**: Padronização e Escalonamento de Dados
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_26_bagunca_inicial.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_2/notebook_slide_26_bagunca_inicial.ipynb
+DESC: # Notebook Slide 26 Bagunca Inicial
+
+**Slide/Página**: 26
+
+**Conceito**: Dados Brutos e Ruidosos.
+
+**Frameworks Sugeridos**: Nenhum framework específico.
+
+----------------------------------------
+FILE: notebook_slide_52_causalidade_niveis.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_3/notebook_slide_52_causalidade_niveis.ipynb
+DESC: # Notebook Slide 52 Causalidade Niveis
+
+**Slide/Página**: 52
+
+**Conceito**: Níveis de Entendimento da Causalidade
+
+**Frameworks Sugeridos**: Pandas, NumPy
+
+----------------------------------------
+FILE: notebook_slide_53_granger_causality.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_3/notebook_slide_53_granger_causality.ipynb
+DESC: # Notebook Slide 53 Granger Causality
+
+**Slide/Página**: 53
+
+**Conceito**: Granger Causality
+
+**Frameworks Sugeridos**: NumPy, Matplotlib.pyplot
+
+----------------------------------------
+FILE: notebook_slide_51_correlacao_espuria.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_3/notebook_slide_51_correlacao_espuria.ipynb
+DESC: # Notebook Slide 51 Correlacao Espuria
+
+**Slide/Página**: 51
+
+**Conceito**: Correlações Espúrias
+
+**Frameworks Sugeridos**: Pandas, NumPy, Matplotlib.pyplot
+
+----------------------------------------
+FILE: notebook_slide_54_granger_causality_statsmodels.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_3/notebook_slide_54_granger_causality_statsmodels.ipynb
+DESC: # Notebook Slide 54 Granger Causality Statsmodels
+
+**Slide/Página**: 54
+
+**Conceito**: Causalidade de Granger e statsmodels
+
+**Frameworks Sugeridos**: Pandas, NumPy, statsmodels
+
+----------------------------------------
+FILE: notebook_slide_77_replicacao_reproducao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_77_replicacao_reproducao.ipynb
+DESC: # Notebook Slide 77 Replicacao Reproducao
+
+**Slide/Página**: 77
+
+**Conceito**: Replicabilidade e Reprodução de Resultados Científicos.
+
+**Frameworks Sugeridos**: Nenhum (foco na compreensão conceitual)
+
+----------------------------------------
+FILE: notebook_slide_76_resumo_melhores_praticas.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_76_resumo_melhores_praticas.ipynb
+DESC: # Notebook Slide 76 Resumo Melhores Praticas
+
+**Slide/Página**: 76
+
+**Conceito**: Resumo e melhores práticas para inferência causal.
+
+**Frameworks Sugeridos**: Nenhum (foco na compreensão conceitual)
+
+----------------------------------------
+FILE: Nenhum (Introdução ao Curso).ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/Nenhum (Introdução ao Curso).ipynb
+DESC: # Nenhum (Introdução Ao Curso)
+
+**Slide/Página**: 80
+
+**Conceito**: Jornada do Curso - O Que Vamos Aprender?
+
+**Frameworks Sugeridos**: Nenhum
+
+----------------------------------------
+FILE: notebook_slide_92_alternativas_nao_parametricas.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_92_alternativas_nao_parametricas.ipynb
+DESC: # Notebook Slide 92 Alternativas Nao Parametricas
+
+**Slide/Página**: 92
+
+**Conceito**: O "Plano B": Alternativas Não-Paramétricas
+
+**Frameworks Sugeridos**: scipy.stats
+
+----------------------------------------
+FILE: notebook_slide_86_pvalor.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_86_pvalor.ipynb
+DESC: # Notebook Slide 86 Pvalor
+
+**Slide/Página**: 86
+
+**Conceito**: O Conceito Mais Importante: O P-valor (P-value).
+
+**Frameworks Sugeridos**: scipy.stats
+
+----------------------------------------
+FILE: notebook_slide_81_inferencia_estatistica.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_81_inferencia_estatistica.ipynb
+DESC: # Notebook Slide 81 Inferencia Estatistica
+
+**Slide/Página**: 81
+
+**Conceito**: O Problema Central: O Que é Inferência Estatística?
+
+**Frameworks Sugeridos**: numpy, pandas
+
+----------------------------------------
+FILE: notebook_slide_87_comparando_duas_medias.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_87_comparando_duas_medias.ipynb
+DESC: # Notebook Slide 87 Comparando Duas Medias
+
+**Slide/Página**: 87
+
+**Conceito**: Módulo 2: Comparando Duas Médias
+
+**Frameworks Sugeridos**: scipy.stats, pandas
+
+----------------------------------------
+FILE: notebook_slide_91_premissas_teste_t.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_91_premissas_teste_t.ipynb
+DESC: # Notebook Slide 91 Premissas Teste T
+
+**Slide/Página**: 91
+
+**Conceito**: Antes de Rodar o Teste: As Premissas Críticas.
+
+**Frameworks Sugeridos**: scipy.stats
+
+----------------------------------------
+FILE: Nenhum (Introdução ao Colab).ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/Nenhum (Introdução ao Colab).ipynb
+DESC: # Nenhum (Introdução Ao Colab)
+
+**Slide/Página**: 78
+
+**Conceito**: Introdução ao Google Colaboratory.
+
+**Frameworks Sugeridos**: Nenhum
+
+----------------------------------------
+FILE: notebook_slide_89_teste_t_student.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_89_teste_t_student.ipynb
+DESC: # Notebook Slide 89 Teste T Student
+
+**Slide/Página**: 89
+
+**Conceito**: A Ferramenta Padrão: O Teste T de Student
+
+**Frameworks Sugeridos**: scipy.stats, pandas, matplotlib
+
+----------------------------------------
+FILE: notebook_slide_82_teorema_central_do_limite.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_82_teorema_central_do_limite.ipynb
+DESC: # Notebook Slide 82 Teorema Central Do Limite
+
+**Slide/Página**: 82
+
+**Conceito**: O Pilar da Estatística: O Teorema Central do Limite (TCL).
+
+**Frameworks Sugeridos**: numpy, pandas, matplotlib/seaborn
+
+----------------------------------------
+FILE: notebook_slide_83_teste_de_hipoteses.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_83_teste_de_hipoteses.ipynb
+DESC: # Notebook Slide 83 Teste De Hipoteses
+
+**Slide/Página**: 83
+
+**Conceito**: A Estrutura do Teste: O Framework do Teste de Hipóteses.
+
+**Frameworks Sugeridos**: scipy.stats
+
+----------------------------------------
+FILE: notebook_slide_94_ordem_rank.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_94_ordem_rank.ipynb
+DESC: # Notebook Slide 94 Ordem Rank
+
+**Slide/Página**: 94
+
+**Conceito**: O que é a Ordem Rank (Postos) dos Dados?
+
+**Frameworks Sugeridos**: scipy.stats, pandas
+
+----------------------------------------
+FILE: Nenhum.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/Nenhum.ipynb
+DESC: # Nenhum
+
+**Slide/Página**: 93
+
+**Conceito**: Imagem ilustrativa do slide anterior
+
+**Frameworks Sugeridos**: Nenhum
+
+----------------------------------------
+FILE: notebook_slide_79_repositorios_dados.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_4/notebook_slide_79_repositorios_dados.ipynb
+DESC: # Notebook Slide 79 Repositorios Dados
+
+**Slide/Página**: 79
+
+**Conceito**: Principais Repositórios de Dados.
+
+**Frameworks Sugeridos**: pandas, matplotlib/seaborn
+
+----------------------------------------
+FILE: notebook_slide_14_youtube_ai.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_14_youtube_ai.ipynb
+DESC: # Notebook Slide 14 Youtube Ai
+
+**Slide/Página**: 14
+
+**Conceito**: A era da IA
+
+**Frameworks Sugeridos**: Nenhum (vídeo no YouTube)
+
+----------------------------------------
+FILE: notebook_slide_16_definicao_data_science.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_16_definicao_data_science.ipynb
+DESC: # Notebook Slide 16 Definicao Data Science
+
+**Slide/Página**: 16
+
+**Conceito**: Definição de Ciência de Dados
+
+**Frameworks Sugeridos**: Nenhum (slide sobre a definição de data science)
+
+----------------------------------------
+FILE: notebook_slide_22_comparativo_roseau.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_22_comparativo_roseau.ipynb
+DESC: # Notebook Slide 22 Comparativo Roseau
+
+**Slide/Página**: 22
+
+**Conceito**: Análise de similaridade de rostos
+
+**Frameworks Sugeridos**: OpenCV, face_recognition (se quiser comparar faces)
+
+----------------------------------------
+FILE: notebook_slide_21_releitura_picasso_van_gogh.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_21_releitura_picasso_van_gogh.ipynb
+DESC: # Notebook Slide 21 Releitura Picasso Van Gogh
+
+**Slide/Página**: 21
+
+**Conceito**: Imagens no estilo de Picasso e Van Gogh
+
+**Frameworks Sugeridos**: Nenhum (slide com imagens no estilo de Picasso e Van Gogh)
+
+----------------------------------------
+FILE: notebook_slide_02_inovacao_justica.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_02_inovacao_justica.ipynb
+DESC: # Notebook Slide 02 Inovacao Justica
+
+**Slide/Página**: 2
+
+**Conceito**: Data Science e Inovação na Justiça Federal
+
+**Frameworks Sugeridos**: Nenhum (foco conceitual)
+
+----------------------------------------
+FILE: notebook_slide_13_dados_petroleo.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_13_dados_petroleo.ipynb
+DESC: # Notebook Slide 13 Dados Petroleo
+
+**Slide/Página**: 13
+
+**Conceito**: Dados como o Novo Petróleo
+
+**Frameworks Sugeridos**: Pandas, Matplotlib, Seaborn
+
+----------------------------------------
+FILE: notebook_slide_18_o_que_nao_e_data_science.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_18_o_que_nao_e_data_science.ipynb
+DESC: # Notebook Slide 18 O Que Nao E Data Science
+
+**Slide/Página**: 18
+
+**Conceito**: Diferenciação entre Data Science e outras áreas
+
+**Frameworks Sugeridos**: Nenhum (slide sobre o que não é data science)
+
+----------------------------------------
+FILE: notebook_slide_19_fluxo_dados.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_19_fluxo_dados.ipynb
+DESC: # Notebook Slide 19 Fluxo Dados
+
+**Slide/Página**: 19
+
+**Conceito**: O Fluxo de Dados
+
+**Frameworks Sugeridos**: Nenhum (foco conceitual)
+
+----------------------------------------
+FILE: notebook_slide_11_conceitos_AI.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_11_conceitos_AI.ipynb
+DESC: # Notebook Slide 11 Conceitos Ai
+
+**Slide/Página**: 11
+
+**Conceito**: Áreas da Inteligência Artificial
+
+**Frameworks Sugeridos**: Nenhum (foco conceitual)
+
+----------------------------------------
+FILE: notebook_slide_05_formacao_projetos.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_05_formacao_projetos.ipynb
+DESC: # Notebook Slide 05 Formacao Projetos
+
+**Slide/Página**: 5
+
+**Conceito**: Formação Acadêmica e Projetos de Inovação
+
+**Frameworks Sugeridos**: Nenhum (slide de apresentação)
+
+----------------------------------------
+FILE: notebook_slide_04_perfil_nauber.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_04_perfil_nauber.ipynb
+DESC: # Notebook Slide 04 Perfil Nauber
+
+**Slide/Página**: 4
+
+**Conceito**: Apresentação do Instrutor
+
+**Frameworks Sugeridos**: Nenhum (slide de apresentação)
+
+----------------------------------------
+FILE: notebook_slide_09_master_machine_learning.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_09_master_machine_learning.ipynb
+DESC: # Notebook Slide 09 Master Machine Learning
+
+**Slide/Página**: 9
+
+**Conceito**: Mater Machine Learning Algorithms
+
+**Frameworks Sugeridos**: Nenhum (slide com livro)
+
+----------------------------------------
+FILE: notebook_slide_23_modelagem_3d.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_23_modelagem_3d.ipynb
+DESC: # Notebook Slide 23 Modelagem 3D
+
+**Slide/Página**: 23
+
+**Conceito**: Modelagem 3D
+
+**Frameworks Sugeridos**: Nenhum (slide com modelagem 3d)
+
+----------------------------------------
+FILE: notebook_slide_17_habilidades_data_scientist.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_17_habilidades_data_scientist.ipynb
+DESC: # Notebook Slide 17 Habilidades Data Scientist
+
+**Slide/Página**: 17
+
+**Conceito**: Habilidades de um Cientista de Dados
+
+**Frameworks Sugeridos**: Nenhum (slide sobre as habilidades do Data Scientist)
+
+----------------------------------------
+FILE: notebook_slide_15_o_que_e_ciencia_dados.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_15_o_que_e_ciencia_dados.ipynb
+DESC: # Notebook Slide 15 O Que E Ciencia Dados
+
+**Slide/Página**: 15
+
+**Conceito**: O que é Ciência de Dados
+
+**Frameworks Sugeridos**: Nenhum (slide sobre o que é ciência de dados)
+
+----------------------------------------
+FILE: notebook_slide_12_popular_science.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_12_popular_science.ipynb
+DESC: # Notebook Slide 12 Popular Science
+
+**Slide/Página**: 12
+
+**Conceito**: Popular Science
+
+**Frameworks Sugeridos**: Nenhum (slide com revista)
+
+----------------------------------------
+FILE: notebook_slide_10_massive_datasets.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_10_massive_datasets.ipynb
+DESC: # Notebook Slide 10 Massive Datasets
+
+**Slide/Página**: 10
+
+**Conceito**: Data Mining of Massive Datasets
+
+**Frameworks Sugeridos**: Nenhum (slide com link para dataset)
+
+----------------------------------------
+FILE: notebook_slide_03_tendencias_oportunidades.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_03_tendencias_oportunidades.ipynb
+DESC: # Notebook Slide 03 Tendencias Oportunidades
+
+**Slide/Página**: 3
+
+**Conceito**: Tendências e Oportunidades em Data Science na Justiça Federal
+
+**Frameworks Sugeridos**: Nenhum (foco conceitual)
+
+----------------------------------------
+FILE: notebook_slide_25_source_albert_gan.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_25_source_albert_gan.ipynb
+DESC: # Notebook Slide 25 Source Albert Gan
+
+**Slide/Página**: 25
+
+**Conceito**: Transferência de Estilo com GANs (Generative Adversarial Networks)
+
+**Frameworks Sugeridos**: TensorFlow, Keras
+
+----------------------------------------
+FILE: notebook_slide_20_deepfakes.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_20_deepfakes.ipynb
+DESC: # Notebook Slide 20 Deepfakes
+
+**Slide/Página**: 20
+
+**Conceito**: Detecção de Deepfakes (implícito)
+
+**Frameworks Sugeridos**: OpenCV, face_recognition (se quiser implementar algo básico)
+
+----------------------------------------
+FILE: notebook_slide_07_foto_antiga.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_07_foto_antiga.ipynb
+DESC: # Notebook Slide 07 Foto Antiga
+
+**Slide/Página**: 7
+
+**Conceito**: Foto do passado
+
+**Frameworks Sugeridos**: Nenhum (slide com foto antiga)
+
+----------------------------------------
+FILE: notebook_slide_08_exemplos_IA.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_08_exemplos_IA.ipynb
+DESC: # Notebook Slide 08 Exemplos Ia
+
+**Slide/Página**: 8
+
+**Conceito**: Exemplos de aplicação de IA
+
+**Frameworks Sugeridos**: Nenhum (slide com exemplos de imagens criadas com IA)
+
+----------------------------------------
+FILE: notebook_slide_24_source_gan.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_24_source_gan.ipynb
+DESC: # Notebook Slide 24 Source Gan
+
+**Slide/Página**: 24
+
+**Conceito**: Transferência de Estilo com GANs (Generative Adversarial Networks)
+
+**Frameworks Sugeridos**: TensorFlow, Keras
+
+----------------------------------------
+FILE: notebook_slide_01_introducao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_01_introducao.ipynb
+DESC: # Notebook Slide 01 Introducao
+
+**Slide/Página**: 1
+
+**Conceito**: Introdução ao Data Science
+
+**Frameworks Sugeridos**: Nenhum (foco conceitual)
+
+----------------------------------------
+FILE: notebook_slide_06_nauber_contato.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_1/notebook_slide_06_nauber_contato.ipynb
+DESC: # Notebook Slide 06 Nauber Contato
+
+**Slide/Página**: 6
+
+**Conceito**: Informações de Contato do Instrutor
+
+**Frameworks Sugeridos**: Nenhum (slide de contato)
+
+----------------------------------------
+FILE: notebook_slide_126_tipos_variaveis.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_6/notebook_slide_126_tipos_variaveis.ipynb
+DESC: # Notebook Slide 126 Tipos Variaveis
+
+**Slide/Página**: 126
+
+**Conceito**: Tipos de Variáveis (Quantitativas e Qualitativas)
+
+**Frameworks Sugeridos**: Nenhum (conceitual)
+
+----------------------------------------
+FILE: notebook_slide_128_caos_dados_reais.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_6/notebook_slide_128_caos_dados_reais.ipynb
+DESC: # Notebook Slide 128 Caos Dados Reais
+
+**Slide/Página**: 128
+
+**Conceito**: O Caos dos Dados Reais (Dados Faltantes, Erros, etc.)
+
+**Frameworks Sugeridos**: Pandas, NumPy
+
+----------------------------------------
+FILE: notebook_slide_129_tratamento_datas.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_6/notebook_slide_129_tratamento_datas.ipynb
+DESC: # Notebook Slide 129 Tratamento Datas
+
+**Slide/Página**: 129
+
+**Conceito**: Tratamento de Datas (Temporalidade)
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_127_etl_estrategias.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_6/notebook_slide_127_etl_estrategias.ipynb
+DESC: # Notebook Slide 127 Etl Estrategias
+
+**Slide/Página**: 127
+
+**Conceito**: Estratégias de ETL (Extrair, Transformar, Carregar)
+
+**Frameworks Sugeridos**: Pandas, SQLAlchemy
+
+----------------------------------------
+FILE: notebook_slide_130_dados_faltantes.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_6/notebook_slide_130_dados_faltantes.ipynb
+DESC: # Notebook Slide 130 Dados Faltantes
+
+**Slide/Página**: 130
+
+**Conceito**: Lidando com Dados Faltantes (NaN/Null)
+
+**Frameworks Sugeridos**: Pandas, NumPy, Scikit-learn
+
+----------------------------------------
+FILE: notebook_slide_185_resumo_melhores_praticas.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_8/notebook_slide_185_resumo_melhores_praticas.ipynb
+DESC: # Notebook Slide 185 Resumo Melhores Praticas
+
+**Slide/Página**: 185
+
+**Conceito**: Resumo e Melhores Práticas de Imputação
+
+**Frameworks Sugeridos**: Pandas, [Diversos, dependendo da escolha]
+
+----------------------------------------
+FILE: notebook_slide_184_imputacao_avancada.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_8/notebook_slide_184_imputacao_avancada.ipynb
+DESC: # Notebook Slide 184 Imputacao Avancada
+
+**Slide/Página**: 184
+
+**Conceito**: Imputação Avançada com Machine Learning
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas, NumPy
+
+----------------------------------------
+FILE: notebook_slide_181_imputacao_simples.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_8/notebook_slide_181_imputacao_simples.ipynb
+DESC: # Notebook Slide 181 Imputacao Simples
+
+**Slide/Página**: 181
+
+**Conceito**: Imputação Simples de Dados Faltantes
+
+**Frameworks Sugeridos**: Pandas, NumPy
+
+----------------------------------------
+FILE: notebook_slide_182_series_temporais.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_8/notebook_slide_182_series_temporais.ipynb
+DESC: # Notebook Slide 182 Series Temporais
+
+**Slide/Página**: 182
+
+**Conceito**: Imputação em Séries Temporais
+
+**Frameworks Sugeridos**: Pandas, Matplotlib
+
+----------------------------------------
+FILE: notebook_slide_183_estrategias_preenchimento_series.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_8/notebook_slide_183_estrategias_preenchimento_series.ipynb
+DESC: # Notebook Slide 183 Estrategias Preenchimento Series
+
+**Slide/Página**: 183
+
+**Conceito**: Estratégias de Preenchimento para Séries Temporais
+
+**Frameworks Sugeridos**: Pandas, Matplotlib
+
+----------------------------------------
+FILE: notebook_slide_218_tipos_de_outliers.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_9/notebook_slide_218_tipos_de_outliers.ipynb
+DESC: # Notebook Slide 218 Tipos De Outliers
+
+**Slide/Página**: 218
+
+**Conceito**: Tipos de outliers (pontuais, contextuais, coletivos).
+
+**Frameworks Sugeridos**: Pandas, NumPy, Matplotlib, Seaborn
+
+----------------------------------------
+FILE: notebook_slide_220_one_class_svm.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_9/notebook_slide_220_one_class_svm.ipynb
+DESC: # Notebook Slide 220 One Class Svm
+
+**Slide/Página**: 220
+
+**Conceito**: One-Class SVM (OCSVM) para detecção de novelty.
+
+**Frameworks Sugeridos**: Scikit-learn, Matplotlib, NumPy
+
+----------------------------------------
+FILE: notebook_slide_219_desafios_area_outliers.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_9/notebook_slide_219_desafios_area_outliers.ipynb
+DESC: # Notebook Slide 219 Desafios Area Outliers
+
+**Slide/Página**: 219
+
+**Conceito**: Desafios da área (desbalanceamento, falta de labels, concept drift).
+
+**Frameworks Sugeridos**: Pandas, Scikit-learn
+
+----------------------------------------
+FILE: notebook_slide_222_isolation_forest.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_9/notebook_slide_222_isolation_forest.ipynb
+DESC: # Notebook Slide 222 Isolation Forest
+
+**Slide/Página**: 222
+
+**Conceito**: Isolation Forest.
+
+**Frameworks Sugeridos**: Scikit-learn, Matplotlib, NumPy
+
+----------------------------------------
+FILE: notebook_slide_221_api_sklearn_anomalias.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_9/notebook_slide_221_api_sklearn_anomalias.ipynb
+DESC: # Notebook Slide 221 Api Sklearn Anomalias
+
+**Slide/Página**: 221
+
+**Conceito**: API do Scikit-learn para anomalias e a convenção invertida.
+
+**Frameworks Sugeridos**: Scikit-learn, NumPy
+
+----------------------------------------
+FILE: notebook_slide_223_local_outlier_factor.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_9/notebook_slide_223_local_outlier_factor.ipynb
+DESC: # Notebook Slide 223 Local Outlier Factor
+
+**Slide/Página**: 223
+
+**Conceito**: Local Outlier Factor (LOF).
+
+**Frameworks Sugeridos**: Scikit-learn, Matplotlib, NumPy
+
+----------------------------------------
+FILE: notebook_slide_217_introducao_outliers.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_9/notebook_slide_217_introducao_outliers.ipynb
+DESC: # Notebook Slide 217 Introducao Outliers
+
+**Slide/Página**: 217
+
+**Conceito**: Introdução à detecção de outliers.
+
+**Frameworks Sugeridos**: NumPy, Matplotlib, Seaborn
+
+----------------------------------------
+FILE: notebook_slide_154_discretizacao_binning.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_154_discretizacao_binning.ipynb
+DESC: # Notebook Slide 154 Discretizacao Binning
+
+**Slide/Página**: 154
+
+**Conceito**: Discretização/Binning
+
+**Frameworks Sugeridos**: Nenhum, este slide é conceitual.
+
+----------------------------------------
+FILE: notebook_slide_166_feature_engineering_intro.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_166_feature_engineering_intro.ipynb
+DESC: # Notebook Slide 166 Feature Engineering Intro
+
+**Slide/Página**: 166
+
+**Conceito**: Introdução à Feature Engineering
+
+**Frameworks Sugeridos**: Nenhum, este slide é conceitual.
+
+----------------------------------------
+FILE: notebook_slide_171_missing_values_detecção.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_171_missing_values_detecção.ipynb
+DESC: # Notebook Slide 171 Missing Values Detecção
+
+**Slide/Página**: 171
+
+**Conceito**: Missing Values - Detecção e Diagnóstico
+
+**Frameworks Sugeridos**: Pandas, Seaborn
+
+----------------------------------------
+FILE: notebook_slide_170_codigo_completo.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_170_codigo_completo.ipynb
+DESC: # Notebook Slide 170 Codigo Completo
+
+**Slide/Página**: 170
+
+**Conceito**: Fluxo de Codificação
+
+**Frameworks Sugeridos**: Pandas, Scikit-learn
+
+----------------------------------------
+FILE: notebook_slide_155_divisao_equal_width.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_155_divisao_equal_width.ipynb
+DESC: # Notebook Slide 155 Divisao Equal Width
+
+**Slide/Página**: 155
+
+**Conceito**: Divisão Matemática: Equal Width
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_167_label_encoding.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_167_label_encoding.ipynb
+DESC: # Notebook Slide 167 Label Encoding
+
+**Slide/Página**: 167
+
+**Conceito**: Transformação de Dados: Label Encoding
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas
+
+----------------------------------------
+FILE: notebook_slide_161_spearman.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_161_spearman.ipynb
+DESC: # Notebook Slide 161 Spearman
+
+**Slide/Página**: 161
+
+**Conceito**: Correlação de Spearman
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_152_necessidade_discretizar.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_152_necessidade_discretizar.ipynb
+DESC: # Notebook Slide 152 Necessidade Discretizar
+
+**Slide/Página**: 152
+
+**Conceito**: Necessidade de Discretização
+
+**Frameworks Sugeridos**: NumPy
+
+----------------------------------------
+FILE: notebook_slide_159_feature_selection_how_to.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_159_feature_selection_how_to.ipynb
+DESC: # Notebook Slide 159 Feature Selection How To
+
+**Slide/Página**: 159
+
+**Conceito**: Feature Selection - How to Choose a Feature Selection Method
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas
+
+----------------------------------------
+FILE: notebook_slide_163_kendalls_rank.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_163_kendalls_rank.ipynb
+DESC: # Notebook Slide 163 Kendalls Rank
+
+**Slide/Página**: 163
+
+**Conceito**: Kendall’s Rank
+
+**Frameworks Sugeridos**: Scipy.stats, Pandas
+
+----------------------------------------
+FILE: notebook_slide_172_estratégia_remocao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_172_estratégia_remocao.ipynb
+DESC: # Notebook Slide 172 Estratégia Remocao
+
+**Slide/Página**: 172
+
+**Conceito**: Estratégia 1 - Remoção (Dropping) de Missing Values
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_151_discretizacao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_151_discretizacao.ipynb
+DESC: # Notebook Slide 151 Discretizacao
+
+**Slide/Página**: 151
+
+**Conceito**: Discretização (Binning)
+
+**Frameworks Sugeridos**: Nenhum, este slide é conceitual.
+
+----------------------------------------
+FILE: notebook_slide_162_chi2_mutual_info.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_162_chi2_mutual_info.ipynb
+DESC: # Notebook Slide 162 Chi2 Mutual Info
+
+**Slide/Página**: 162
+
+**Conceito**: Módulo 2: Variáveis Categóricas
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas
+
+----------------------------------------
+FILE: notebook_slide_156_divisao_equal_frequency.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_156_divisao_equal_frequency.ipynb
+DESC: # Notebook Slide 156 Divisao Equal Frequency
+
+**Slide/Página**: 156
+
+**Conceito**: Divisão Estatística: Equal Frequency
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_168_functional_requirements.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_168_functional_requirements.ipynb
+DESC: # Notebook Slide 168 Functional Requirements
+
+**Slide/Página**: 168
+
+**Conceito**: Functional Requirements Steps
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_160_pearson_spearman.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_160_pearson_spearman.ipynb
+DESC: # Notebook Slide 160 Pearson Spearman
+
+**Slide/Página**: 160
+
+**Conceito**: Seleção de Features: Pearson e Spearman
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas, Matplotlib
+
+----------------------------------------
+FILE: notebook_slide_164_chisquared.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_164_chisquared.ipynb
+DESC: # Notebook Slide 164 Chisquared
+
+**Slide/Página**: 164
+
+**Conceito**: Chi-Squared
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas
+
+----------------------------------------
+FILE: notebook_slide_153_vocabulário_discretizacao.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_153_vocabulário_discretizacao.ipynb
+DESC: # Notebook Slide 153 Vocabulário Discretizacao
+
+**Slide/Página**: 153
+
+**Conceito**: Vocabulário da Discretização
+
+**Frameworks Sugeridos**: Nenhum, este slide é sobre vocabulário.
+
+----------------------------------------
+FILE: notebook_slide_158_feature_selection.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_158_feature_selection.ipynb
+DESC: # Notebook Slide 158 Feature Selection
+
+**Slide/Página**: 158
+
+**Conceito**: Seleção de Features
+
+**Frameworks Sugeridos**: Nenhum, este slide é conceitual.
+
+----------------------------------------
+FILE: notebook_slide_157_decision_tree_binning.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_157_decision_tree_binning.ipynb
+DESC: # Notebook Slide 157 Decision Tree Binning
+
+**Slide/Página**: 157
+
+**Conceito**: Jeito Inteligente: Decision Tree Binning
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas
+
+----------------------------------------
+FILE: notebook_slide_169_etl.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_169_etl.ipynb
+DESC: # Notebook Slide 169 Etl
+
+**Slide/Página**: 169
+
+**Conceito**: Fluxo de ETL
+
+**Frameworks Sugeridos**: Pandas
+
+----------------------------------------
+FILE: notebook_slide_165_mutual_information.ipynb
+PATH: /Users/naubergois/curso_ciencia_dados_pnud/curso_trf5_data_science/notebooks_pnud/part_7/notebook_slide_165_mutual_information.ipynb
+DESC: # Notebook Slide 165 Mutual Information
+
+**Slide/Página**: 165
+
+**Conceito**: Mutual Information (MI)
+
+**Frameworks Sugeridos**: Scikit-learn, Pandas
+
+----------------------------------------
